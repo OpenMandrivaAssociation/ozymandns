@@ -1,6 +1,6 @@
 %define name		ozymandns
 %define version		0.1
-%define release		4
+%define release		5
 
 Name:		%{name}
 Version:	%{version}
